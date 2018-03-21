@@ -1,4 +1,4 @@
-### The Assembly Extractor to allow you to extract the dependencies from `EcoServer.exe`.
+### The Assembly Extractor to allow you to extract the dependencies from your server executable.
 
 To use please download and compile then place `Rocket.Eco.Extractor.exe` next to your `EcoServer.exe` and run the extractor.
 
