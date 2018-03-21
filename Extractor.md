@@ -1,4 +1,4 @@
-### The Assembly Extractor to allow you to extract the dependencies from your server executable.
+### Use this to get the references to begin creating plugins.
 
 To use please download and compile then place `Rocket.Eco.Extractor.exe` next to `EcoServer.exe` and run the extractor.
 
