@@ -1,3 +1,3 @@
 ### This wiki for the Eco implementation of [RocketMod](https://rocketmod.net)!
 
-Currently only the [Extractor](https://github.com/ChubbyQuokka/Rocket.Eco/wiki/Extractor) works fully.
+As we are awaiting the RocketMod rework, only the [Extractor](https://github.com/ChubbyQuokka/Rocket.Eco/wiki/Extractor) works.
