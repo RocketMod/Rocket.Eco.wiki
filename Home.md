@@ -1,1 +1,1 @@
-### This wiki for the Eco implementation of [RocketMod](https://rocketmod.net)!
+### This is the wiki for the Eco implementation of [RocketMod](https://rocketmod.net)!
